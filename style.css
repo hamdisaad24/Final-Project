@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    list-style-type: none;
+
+    box-sizing: border-box;
+    position: relative;
+}
+
+body{
+    min-height: 100svh;
+    max-width: 100svw;
+}
+
+
+
+header{
+    padding: 10px;
+    background-color: #DEEFFF;
+}
+
+header .container-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 5px 20px;
+}
+
+header .container-nav h1{
+    color: #0A483C;
+}
+
+header div .links{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header div .links ul{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
